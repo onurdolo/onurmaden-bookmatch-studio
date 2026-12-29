@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Onur Maden Bookmatch</string>
+    <string name="title_activity_main">Onur Maden Bookmatch</string>
+    <string name="package_name">com.onurmaden.bookmatch</string>
+    <string name="custom_url_scheme">com.onurmaden.bookmatch</string>
+</resources>
