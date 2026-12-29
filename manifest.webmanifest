@@ -1,0 +1,17 @@
+{
+  "name": "Onur Maden - Bookmatch Studio",
+  "short_name": "Bookmatch",
+  "description": "Profesyonel mermer 2'li ve 4'lü BookMatch tasarım stüdyosu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf0f3",
+  "theme_color": "#17283b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
